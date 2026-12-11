@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['todo_20list_11840',['Todo List',['../todo.html',1,'']]]
+  ['core_0',['BitShares Core',['../index.html',1,'']]]
 ];
